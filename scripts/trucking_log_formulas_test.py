@@ -232,6 +232,8 @@ class TestAgainstWorkbookCache(unittest.TestCase):
     def setUpClass(cls):
         import openpyxl
 
+import utils.transport
+import utils.session
         cls.wb = openpyxl.load_workbook(XLSX, data_only=False)
         cls.wbv = openpyxl.load_workbook(XLSX, data_only=True)
         cls.rec = cls.wb["Trucking Record"]
